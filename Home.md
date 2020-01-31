@@ -3,9 +3,9 @@
 ## Table of Contents 
 
 1. [General instructions](https://github.com/pearlxcore/Huawei-Router-Tool/wiki#1-general-instructions)
-2. API pages - Requests and Responses 
-   * Cradle module
-   * DDNS module
+2. [API pages - Requests and Responses](https://github.com/pearlxcore/Huawei-Router-Tool/wiki#2-api-pages---requests-and-responses)
+   * [Cradle module](https://github.com/pearlxcore/Huawei-Router-Tool/wiki#cradle-module)
+   * [DDNS module](https://github.com/pearlxcore/Huawei-Router-Tool/wiki#ddns-module)
    * Device module
    * DHCP module
    * Diagnosis module
