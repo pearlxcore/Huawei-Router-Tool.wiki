@@ -2,7 +2,7 @@
 
 ## Table of Contents 
 
-[1. General instructions](https://github.com/pearlxcore/Huawei-Router-Tool/wiki#1-general-instructions)
+1. [General instructions](https://github.com/pearlxcore/Huawei-Router-Tool/wiki#1-general-instructions)
 2. API pages - Requests and Responses 
 
    * Cradle module
