@@ -6,32 +6,32 @@
 2. [API pages - Requests and Responses](https://github.com/pearlxcore/Huawei-Router-Tool/wiki#2-api-pages---requests-and-responses)
    * [Cradle module](https://github.com/pearlxcore/Huawei-Router-Tool/wiki#cradle-module)
    * [DDNS module](https://github.com/pearlxcore/Huawei-Router-Tool/wiki#ddns-module)
-   * Device module
-   * DHCP module
-   * Diagnosis module
-   * Dialup module
-   * Filemanager module
-   * Global module
-   * Host module
-   * Language module
-   * Monitoring module
-   * Net module
-   * Online-update module
-   * OTA module
-   * Pb module
-   * PIN module
-   * Redirection module
-   * Sdcard module
-   * Security module
-   * SMS module
-   * Sntp module
-   * STK module
-   * The user module
-   * USSD module
-   * Voice module
-   * Webserver module
-   * WLAN module
-   * Comments 
+   * [Device module](https://github.com/pearlxcore/Huawei-Router-Tool/wiki#dhcp-module)
+   * [DHCP module]()
+   * [Diagnosis module]()
+   * [Dialup module]()
+   * [Filemanager module]()
+   * [Global module]()
+   * [Host module]()
+   * [Language module]()
+   * [Monitoring module]()
+   * [Net module]()
+   * [Online-update module]()
+   * [OTA module]()
+   * [Pb module]()
+   * [PIN module]()
+   * [Redirection module]()
+   * [Sdcard module]()
+   * [Security module]()
+   * [SMS module]()
+   * [Sntp module]()
+   * [STK module]()
+   * [The user module]()
+   * [USSD module]()
+   * [Voice module]()
+   * [Webserver module]()
+   * [WLAN module]()
+   * [Comments]()
 3. API usage 
 4. Error numbers
 5. Other
